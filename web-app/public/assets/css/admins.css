@@ -1,0 +1,307 @@
+/* =====================================
+   Page & Cards
+===================================== */
+
+.ad-page .card {
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    box-shadow: none;
+}
+
+.ad-page .card-header {
+    background: #fff;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 0.9rem 1.25rem;
+}
+
+.ad-page .card-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.ad-page .card-title i {
+    color: #6b7280;
+    font-size: 0.9rem;
+}
+
+.ad-page .card-footer {
+    background: #fff;
+    border-top: 1px solid #e5e7eb;
+}
+
+.ad-page label {
+    font-weight: 500;
+    font-size: 0.875rem;
+    color: #374151;
+}
+
+.ad-page .form-control {
+    border-color: #d1d5db;
+}
+
+.ad-page .form-control:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+.ad-page .notes-list {
+    font-size: 0.85rem;
+    color: #6b7280;
+    margin-bottom: 0;
+    padding-left: 1.1rem;
+}
+
+.ad-page .notes-list li {
+    margin-bottom: 0.35rem;
+}
+
+/* =====================================
+   Buttons
+===================================== */
+
+.ad-page .btn-primary {
+    background: #0969f8;
+    border-color: #0969f8;
+}
+
+.ad-page .btn-primary:hover {
+    background: #0969f8;
+    border-color: #0969f8;
+    opacity: 0.9;
+}
+
+.ad-page .btn-outline-primary {
+    border-color: #0969f8;
+    color: #0969f8;
+}
+
+.ad-page .btn-outline-primary:hover {
+    background: #0969f8;
+    border-color: #0969f8;
+    color: #fff;
+}
+
+.ad-page .btn-outline-secondary {
+    border-color: #d1d5db;
+    color: #6b7280;
+}
+
+.ad-page .btn-outline-secondary:hover {
+    background: #0969f8;
+    border-color: #0969f8;
+    color: #fff;
+}
+
+.ad-page .btn-outline-danger {
+    border-color: #fca5a5;
+    color: #dc2626;
+}
+
+.ad-page .btn-outline-danger:hover {
+    background: #dc2626;
+    border-color: #dc2626;
+    color: #fff;
+}
+
+/* =====================================
+   Card Header Layout
+===================================== */
+
+.ad-page .ad-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.ad-page .ad-card-header-actions {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+}
+
+/* =====================================
+   Statistics
+===================================== */
+
+.ad-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    padding: 1.1rem 1.25rem;
+    height: 100%;
+}
+
+.ad-stat-icon {
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+}
+
+.ad-stat-icon.primary {
+    background: #eef2ff;
+    color: #4338ca;
+}
+
+.ad-stat-icon.success {
+    background: #ecfdf5;
+    color: #059669;
+}
+
+.ad-stat-icon.warning {
+    background: #fffbeb;
+    color: #b45309;
+}
+
+.ad-stat-icon.danger {
+    background: #fef2f2;
+    color: #dc2626;
+}
+
+.ad-stat-icon.info {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.ad-stat-value {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #111827;
+    line-height: 1.2;
+}
+
+.ad-stat-label {
+    font-size: 0.8rem;
+    color: #6b7280;
+}
+
+/* =====================================
+   Table
+===================================== */
+
+.ad-page .table td,
+.ad-page .table th {
+    vertical-align: middle;
+}
+
+.ad-page .table thead th {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: #6b7280;
+    font-weight: 700;
+    border-top: none;
+    border-bottom: 1px solid #e5e7eb;
+    background: #f9fafb;
+}
+
+.ad-page .table td {
+    font-size: 0.9rem;
+    color: #1f2937;
+    border-color: #f0f1f3;
+}
+
+.ad-page .table-hover tbody tr:hover {
+    background: #f9fafb;
+}
+
+/* =====================================
+   Search
+===================================== */
+
+.ad-page .ad-search {
+    max-width: 450px;
+}
+
+.ad-page .ad-search .form-control {
+    border-radius: 6px 0 0 6px;
+    border-color: #d1d5db;
+}
+
+.ad-page .ad-search .btn {
+    border-radius: 0 6px 6px 0;
+    background: #0969f8;
+    border-color: #0969f8;
+    color: #fff;
+}
+
+/* =====================================
+   Badges
+===================================== */
+
+.ad-page .badge {
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.35rem 0.65rem;
+    border-radius: 20px;
+}
+
+.ad-page .badge-pill-neutral {
+    background: #f3f4f6;
+    color: #374151;
+}
+
+.ad-page .badge-pill-success {
+    background: #ecfdf5;
+    color: #059669;
+}
+
+.ad-page .badge-pill-warning {
+    background: #fffbeb;
+    color: #b45309;
+}
+
+.ad-page .badge-pill-danger {
+    background: #fef2f2;
+    color: #dc2626;
+}
+
+.ad-page .badge-pill-info {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+/* =====================================
+   Alerts
+===================================== */
+
+.ad-page .alert-success {
+    background: #ecfdf5;
+    color: #059669;
+    border: 1px solid #a7f3d0;
+    border-radius: 6px;
+}
+
+.ad-page .alert-danger {
+    background: #fef2f2;
+    color: #dc2626;
+    border: 1px solid #fecaca;
+    border-radius: 6px;
+}
+
+/* =====================================
+   Form (create / edit pages)
+===================================== */
+
+.ad-page .ad-form-card {
+    max-width: 680px;
+}
+
+.ad-page .form-group {
+    margin-bottom: 1.25rem;
+}
+
+.ad-page .form-group label {
+    display: block;
+    margin-bottom: 0.4rem;
+}

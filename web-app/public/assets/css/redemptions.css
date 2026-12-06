@@ -1,0 +1,604 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+.rd-page {
+    font-family: 'Inter', sans-serif;
+}
+
+/* =====================================
+   Page & Cards
+===================================== */
+
+.rd-page .card {
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(31, 41, 55, .06);
+    transition: box-shadow .3s;
+    overflow: hidden;
+}
+
+.rd-page .card:hover {
+    box-shadow: 0 10px 28px rgba(31, 41, 55, .1);
+}
+
+.rd-page .card-header {
+    background: #fff;
+    border-bottom: 1px solid #f1f3f9;
+    padding: 1rem 1.4rem;
+}
+
+.rd-page .card-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #1f2937;
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
+
+.rd-page .card-title i {
+    color: #059669;
+    font-size: 0.95rem;
+}
+
+.rd-page .card-footer {
+    background: #fafbfe;
+    border-top: 1px solid #f1f3f9;
+}
+
+.rd-page label {
+    font-weight: 600;
+    font-size: 0.875rem;
+    color: #374151;
+}
+
+.rd-page .form-control {
+    border-color: #e5e7eb;
+    border-radius: 8px;
+    transition: border-color .25s, box-shadow .25s, transform .15s;
+}
+
+.rd-page .form-control:focus {
+    border-color: #10b981;
+    box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.12);
+    transform: translateY(-1px);
+}
+
+.rd-page .section-label {
+    font-size: 0.75rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #6b7280;
+    font-weight: 700;
+    position: relative;
+    padding-left: 12px;
+}
+
+.rd-page .section-label::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: #059669;
+}
+
+.rd-page .notes-list {
+    font-size: 0.85rem;
+    color: #6b7280;
+    margin-bottom: 0;
+    padding-left: 1.1rem;
+}
+
+.rd-page .notes-list li {
+    margin-bottom: 0.4rem;
+    transition: color .2s, transform .2s;
+}
+
+.rd-page .notes-list li:hover {
+    color: #059669;
+    transform: translateX(3px);
+}
+
+/* =====================================
+   Buttons
+===================================== */
+
+.rd-page .btn {
+    border-radius: 9px;
+    font-weight: 600;
+    transition: transform .2s cubic-bezier(.22, 1, .36, 1), box-shadow .25s;
+}
+
+.rd-page .btn-primary {
+    background: linear-gradient(135deg, #34d399, #059669);
+    border-color: transparent;
+    box-shadow: 0 4px 12px rgba(5, 150, 105, .28);
+}
+
+.rd-page .btn-primary:hover {
+    background: linear-gradient(135deg, #34d399, #059669);
+    border-color: transparent;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(5, 150, 105, .35);
+    opacity: 1;
+}
+
+.rd-page .btn-primary:active {
+    transform: translateY(0) scale(.97);
+}
+
+.rd-page .btn-outline-secondary {
+    border-color: #d1d5db;
+    color: #6b7280;
+}
+
+.rd-page .btn-outline-secondary:hover {
+    background: linear-gradient(135deg, #34d399, #059669);
+    border-color: transparent;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(5, 150, 105, .3);
+}
+
+.rd-page .btn-outline-success {
+    border-color: #d1d5db;
+    color: #059669;
+}
+
+.rd-page .btn-outline-success:hover {
+    background: linear-gradient(135deg, #34d399, #059669);
+    border-color: transparent;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(5, 150, 105, .3);
+}
+
+/* =====================================
+   Card Header Layout
+===================================== */
+
+.rd-page .rd-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.rd-page .rd-card-header-actions {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+}
+
+/* =====================================
+   Statistics
+===================================== */
+
+.rd-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    background: #fff;
+    border: none;
+    border-radius: 14px;
+    padding: 1.2rem 1.3rem;
+    height: 100%;
+    box-shadow: 0 6px 18px rgba(31, 41, 55, .06);
+    transition: transform .3s cubic-bezier(.22, 1, .36, 1), box-shadow .3s;
+    animation: rdFadeUp .45s ease both;
+}
+
+.rd-stat-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 32px rgba(31, 41, 55, .13);
+}
+
+.rd-stat-icon {
+    flex-shrink: 0;
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.05rem;
+    transition: transform .3s cubic-bezier(.22, 1, .36, 1);
+}
+
+.rd-stat-card:hover .rd-stat-icon {
+    transform: scale(1.12) rotate(-6deg);
+}
+
+.rd-stat-icon.primary {
+    background: linear-gradient(135deg, #eef2ff, #e0e7ff);
+    color: #4338ca;
+}
+
+.rd-stat-icon.success {
+    background: linear-gradient(135deg, #ecfdf5, #d1fae5);
+    color: #059669;
+}
+
+.rd-stat-icon.warning {
+    background: linear-gradient(135deg, #fffbeb, #fef3c7);
+    color: #b45309;
+}
+
+.rd-stat-icon.info {
+    background: linear-gradient(135deg, #eff6ff, #dbeafe);
+    color: #2563eb;
+}
+
+.rd-stat-value {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #111827;
+    line-height: 1.2;
+}
+
+.rd-stat-label {
+    font-size: 0.8rem;
+    color: #6b7280;
+    font-weight: 500;
+}
+
+.rd-page .row>div:nth-child(1) .rd-stat-card {
+    animation-delay: .05s;
+}
+
+.rd-page .row>div:nth-child(2) .rd-stat-card {
+    animation-delay: .10s;
+}
+
+.rd-page .row>div:nth-child(3) .rd-stat-card {
+    animation-delay: .15s;
+}
+
+.rd-page .row>div:nth-child(4) .rd-stat-card {
+    animation-delay: .20s;
+}
+
+@keyframes rdFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =====================================
+   Redemption Summary Panel (Create page)
+===================================== */
+
+.rd-summary {
+    border: none;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(31, 41, 55, .06);
+    animation: rdFadeUp .4s ease both;
+}
+
+.rd-summary .rd-summary-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.85rem 1.1rem;
+    border-bottom: 1px solid #f1f3f9;
+    font-size: 0.9rem;
+    transition: background .2s;
+}
+
+.rd-summary .rd-summary-row:hover {
+    background: #f5fdf9;
+}
+
+.rd-summary .rd-summary-row:last-child {
+    border-bottom: none;
+}
+
+.rd-summary .rd-summary-row.total {
+    background: linear-gradient(135deg, #f0fdf4, #ecfdf5);
+    font-weight: 700;
+}
+
+.rd-summary .rd-summary-row.total:hover {
+    background: linear-gradient(135deg, #f0fdf4, #ecfdf5);
+}
+
+.rd-summary .label {
+    color: #6b7280;
+}
+
+.rd-summary .value {
+    color: #111827;
+    font-weight: 700;
+    transition: transform .2s;
+}
+
+.rd-summary .rd-summary-row:hover .value {
+    transform: scale(1.05);
+}
+
+.rd-summary .rd-summary-row.total .value {
+    background: linear-gradient(135deg, #059669, #047857);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* =====================================
+   Table
+===================================== */
+
+.rd-page .table td,
+.rd-page .table th {
+    vertical-align: middle;
+}
+
+.rd-page .table thead th {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #6b7280;
+    font-weight: 700;
+    border-top: none;
+    border-bottom: 2px solid #f1f3f9;
+    background: #fafbfe;
+    padding: 14px 12px;
+}
+
+.rd-page .table td {
+    font-size: 0.9rem;
+    color: #1f2937;
+    border-color: #f1f3f9;
+    padding: 13px 12px;
+    transition: background .2s;
+}
+
+.rd-page .table-hover tbody tr {
+    transition: background-color .2s, box-shadow .2s;
+}
+
+.rd-page .table-hover tbody tr:hover {
+    background: #f5fdf9;
+    box-shadow: inset 3px 0 0 #059669;
+}
+
+/* =====================================
+   Search
+===================================== */
+
+.rd-page .rd-search {
+    max-width: 450px;
+}
+
+.rd-page .rd-search .form-control {
+    border-radius: 8px 0 0 8px;
+    border-color: #e5e7eb;
+    transition: border-color .25s, box-shadow .25s;
+}
+
+.rd-page .rd-search .form-control:focus {
+    border-color: #10b981;
+    box-shadow: 0 0 0 4px rgba(16, 185, 129, .12);
+}
+
+.rd-page .rd-search .btn {
+    border-radius: 0 8px 8px 0;
+    background: linear-gradient(135deg, #34d399, #059669);
+    border-color: transparent;
+    color: #fff;
+    transition: filter .2s, transform .2s;
+}
+
+.rd-page .rd-search .btn:hover {
+    filter: brightness(1.08);
+    transform: translateY(-1px);
+}
+
+/* =====================================
+   Badges
+===================================== */
+
+.rd-page .badge {
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.4rem 0.75rem;
+    border-radius: 20px;
+    letter-spacing: .2px;
+    transition: transform .2s;
+}
+
+.rd-page .badge:hover {
+    transform: translateY(-1px);
+}
+
+.rd-page .badge-pill-neutral {
+    background: #f3f4f6;
+    color: #374151;
+}
+
+.rd-page .badge-pill-success {
+    background: linear-gradient(135deg, #ecfdf5, #d1fae5);
+    color: #059669;
+}
+
+.rd-page .badge-pill-warning {
+    background: linear-gradient(135deg, #fffbeb, #fef3c7);
+    color: #b45309;
+}
+
+.rd-page .badge-pill-danger {
+    background: linear-gradient(135deg, #fef2f2, #fee2e2);
+    color: #dc2626;
+}
+
+/* =====================================
+   Alerts
+===================================== */
+
+.rd-page .alert-success {
+    background: linear-gradient(135deg, #ecfdf5, #d1fae5);
+    color: #059669;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(5, 150, 105, .12);
+    animation: rdFadeUp .35s ease both;
+}
+
+.rd-page .alert-danger {
+    background: linear-gradient(135deg, #fef2f2, #fee2e2);
+    color: #dc2626;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(220, 38, 38, .12);
+    animation: rdFadeUp .35s ease both;
+}
+
+.modal-backdrop {
+    z-index: 1040 !important;
+}
+
+.premium-modal {
+    z-index: 1050 !important;
+}
+
+/* =====================================
+   PREMIUM SQUARE REDEMPTION MODAL
+===================================== */
+
+/* 1. Modal Entrance & Square-ish Shape */
+@keyframes modalSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.premium-modal .modal-dialog {
+    max-width: 540px;
+    /* Reduced width creates the 'Square' feel */
+    margin: 1.75rem auto;
+    animation: modalSlideUp 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.premium-modal .modal-content {
+    border: none;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
+}
+
+/* 2. Premium Purple Header (Matching Add Student) */
+.premium-header {
+    background: linear-gradient(135deg, #4338ca 0%, #6366f1 50%, #8b5cf6 100%) !important;
+    padding: 2.5rem 2rem 3rem !important;
+    /* Adjusted padding */
+    text-align: center;
+    position: relative;
+    border: none !important;
+}
+
+.premium-header::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background: url('https://www.transparenttextures.com/patterns/cubes.png');
+    opacity: 0.1;
+    pointer-events: none;
+}
+
+.premium-title {
+    font-weight: 800 !important;
+    font-size: 1.5rem !important;
+    color: white !important;
+    margin-bottom: 5px;
+}
+
+/* 3. The Overlapping Profile Sticker */
+.profile-upload-wrapper {
+    position: relative;
+    width: 140px;
+    height: 140px;
+    margin: -75px auto 20px;
+    /* This creates the 'Sticker' overlap */
+    z-index: 20;
+}
+
+.premium-preview {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    background: #ffffff;
+    border: 7px solid #ffffff;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    display: block;
+}
+
+/* 4. Icon-First Inputs */
+.form-floating-custom {
+    position: relative;
+    margin-bottom: 1rem;
+}
+
+.premium-input {
+    background: #f8fafc !important;
+    border: 2px solid #e2e8f0 !important;
+    border-radius: 14px !important;
+    padding: 12px 16px 12px 48px !important;
+    height: auto !important;
+    font-weight: 600;
+    font-size: 0.95rem !important;
+}
+
+.premium-input:focus {
+    background: #fff !important;
+    border-color: #6366f1 !important;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1) !important;
+}
+
+.input-icon {
+    position: absolute;
+    left: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #94a3b8;
+    font-size: 1rem;
+    z-index: 5;
+}
+
+/* 5. Summary Section (Result of Redemption) */
+.rd-result-panel {
+    background: #f8fafc;
+    border-radius: 20px;
+    border: 1px solid #e2e8f0;
+    padding: 1.25rem;
+    margin-top: 1.5rem;
+}
+
+.btn-premium-save {
+    background: linear-gradient(135deg, #4338ca 0%, #6366f1 100%);
+    color: white;
+    border: none;
+    border-radius: 14px;
+    padding: 14px 30px;
+    font-weight: 800;
+    box-shadow: 0 6px 20px rgba(67, 56, 202, 0.3);
+}

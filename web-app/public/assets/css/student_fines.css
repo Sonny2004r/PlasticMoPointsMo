@@ -1,0 +1,649 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+.sf-page {
+    font-family: 'Inter', sans-serif;
+}
+
+/* =====================================
+   Page
+===================================== */
+
+.sf-page .content-header h1 {
+    font-weight: 800;
+    background: linear-gradient(135deg, #1f2937 0%, #4338ca 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    letter-spacing: -.5px;
+}
+
+.sf-page .content-header p {
+    margin-top: 5px;
+    color: #6b7280;
+}
+
+/* =====================================
+   Cards
+===================================== */
+
+.sf-page .card {
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(31, 41, 55, .06);
+    transition: box-shadow .3s;
+    overflow: hidden;
+}
+
+.sf-page .card:hover {
+    box-shadow: 0 10px 28px rgba(31, 41, 55, .1);
+}
+
+.sf-page .card-header {
+    background: #fff;
+    border-bottom: 1px solid #f1f3f9;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 1rem 1.4rem;
+}
+
+.sf-page .card-title {
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: #1f2937;
+    margin-bottom: 0;
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
+
+.sf-page .card-tools {
+    margin-left: auto;
+}
+
+.sf-page .card-tools .btn {
+    margin-left: 5px;
+}
+
+/* =====================================
+   Buttons
+===================================== */
+
+.sf-page .btn {
+    border-radius: 9px;
+    font-weight: 600;
+    transition: transform .2s cubic-bezier(.22, 1, .36, 1), box-shadow .25s;
+}
+
+.sf-page .btn-primary {
+    background: linear-gradient(135deg, #4f7cff, #3b5bfd);
+    border-color: transparent;
+    box-shadow: 0 4px 12px rgba(59, 91, 253, .28);
+}
+
+.sf-page .btn-primary:hover {
+    background: linear-gradient(135deg, #4f7cff, #3b5bfd);
+    border-color: transparent;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(59, 91, 253, .35);
+    opacity: 1;
+}
+
+.sf-page .btn-primary:active {
+    transform: translateY(0) scale(.97);
+}
+
+.sf-page .btn-outline-secondary {
+    border-color: #e5e7eb;
+    color: #6b7280;
+    background: transparent;
+    transition: transform .2s, background .2s, color .2s;
+}
+
+.sf-page .btn-outline-secondary:hover {
+    background: #f3f4f6;
+    color: #374151;
+    transform: translateY(-2px);
+}
+
+/* =====================================
+   Statistics
+===================================== */
+
+.sf-page .sf-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    background: #fff;
+    border: none;
+    border-radius: 14px;
+    padding: 1.2rem 1.3rem;
+    height: 100%;
+    box-shadow: 0 6px 18px rgba(31, 41, 55, .06);
+    transition: transform .3s cubic-bezier(.22, 1, .36, 1), box-shadow .3s;
+    animation: sfFadeUp .45s ease both;
+}
+
+.sf-page .sf-stat-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 32px rgba(31, 41, 55, .13);
+}
+
+.sf-page .sf-stat-icon {
+    flex-shrink: 0;
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.05rem;
+    transition: transform .3s cubic-bezier(.22, 1, .36, 1);
+}
+
+.sf-page .sf-stat-card:hover .sf-stat-icon {
+    transform: scale(1.12) rotate(-6deg);
+}
+
+.sf-page .sf-stat-icon.primary {
+    background: linear-gradient(135deg, #eef2ff, #e0e7ff);
+    color: #4338ca;
+}
+
+.sf-page .sf-stat-icon.success {
+    background: linear-gradient(135deg, #ecfdf5, #d1fae5);
+    color: #059669;
+}
+
+.sf-page .sf-stat-icon.warning {
+    background: linear-gradient(135deg, #fffbeb, #fef3c7);
+    color: #b45309;
+}
+
+.sf-page .sf-stat-icon.danger {
+    background: linear-gradient(135deg, #fef2f2, #fee2e2);
+    color: #dc2626;
+}
+
+.sf-page .sf-stat-value {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #111827;
+    line-height: 1.2;
+}
+
+.sf-page .sf-stat-label {
+    font-size: 0.8rem;
+    color: #6b7280;
+    font-weight: 500;
+}
+
+.sf-page .row>div:nth-child(1) .sf-stat-card {
+    animation-delay: .05s;
+}
+
+.sf-page .row>div:nth-child(2) .sf-stat-card {
+    animation-delay: .10s;
+}
+
+.sf-page .row>div:nth-child(3) .sf-stat-card {
+    animation-delay: .15s;
+}
+
+.sf-page .row>div:nth-child(4) .sf-stat-card {
+    animation-delay: .20s;
+}
+
+@keyframes sfFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =====================================
+   Search
+===================================== */
+
+.sf-page .search-box {
+    max-width: 420px;
+}
+
+.sf-page .search-box .form-control {
+    border-color: #e5e7eb;
+    border-radius: 8px;
+    transition: border-color .25s, box-shadow .25s;
+}
+
+.sf-page .search-box .form-control:focus {
+    border-color: #4f7cff;
+    box-shadow: 0 0 0 4px rgba(79, 124, 255, .12);
+}
+
+/* =====================================
+   Table
+===================================== */
+
+.sf-page .table-responsive {
+    overflow-x: auto;
+}
+
+.sf-page .table th,
+.sf-page .table td {
+    vertical-align: middle;
+}
+
+.sf-page .table thead th {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #6b7280;
+    font-weight: 700;
+    border-top: none;
+    border-bottom: 2px solid #f1f3f9;
+    background: #fafbfe;
+    padding: 14px 12px;
+}
+
+.sf-page .table td {
+    font-size: 0.9rem;
+    color: #1f2937;
+    border-color: #f1f3f9;
+    padding: 13px 12px;
+    transition: background .2s;
+}
+
+.sf-page .table-hover tbody tr {
+    transition: background-color .2s, box-shadow .2s;
+}
+
+.sf-page .table-hover tbody tr:hover {
+    background: #fef5f5;
+    box-shadow: inset 3px 0 0 #dc2626;
+}
+
+/* =====================================
+   Badges
+===================================== */
+
+.sf-page .badge {
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.4rem 0.75rem;
+    border-radius: 20px;
+    letter-spacing: .2px;
+    transition: transform .2s;
+}
+
+.sf-page .badge:hover {
+    transform: translateY(-1px);
+}
+
+.sf-page .badge-info {
+    background: #f3f4f6;
+    color: #374151;
+}
+
+.sf-page .badge-success {
+    background: linear-gradient(135deg, #ecfdf5, #d1fae5);
+    color: #059669;
+}
+
+.sf-page .badge-warning {
+    background: linear-gradient(135deg, #fffbeb, #fef3c7);
+    color: #b45309;
+}
+
+.sf-page .badge-danger {
+    background: linear-gradient(135deg, #fef2f2, #fee2e2);
+    color: #dc2626;
+}
+
+/* =====================================
+   Student Preview (used in create_modal.php)
+===================================== */
+
+.sf-page .student-card {
+    text-align: center;
+    animation: sfFadeUp .4s ease both;
+    background: #fff;
+    border-radius: 16px;
+    padding: 1.75rem 1.25rem;
+    box-shadow: 0 10px 30px rgba(31, 41, 55, .08);
+    border: 1px solid #f4f0f0;
+    position: relative;
+    overflow: hidden;
+}
+
+.sf-page .student-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #f87171, #dc2626, #b91c1c);
+}
+
+.sf-page .preview-photo {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #fff;
+    box-shadow: 0 0 0 6px #fff, 0 10px 26px rgba(220, 38, 38, .2);
+    transition: transform .3s cubic-bezier(.22, 1, .36, 1), box-shadow .3s;
+}
+
+.sf-page .preview-photo:hover {
+    transform: scale(1.06) rotate(1deg);
+    box-shadow: 0 0 0 6px #fff, 0 16px 34px rgba(220, 38, 38, .3);
+}
+
+.sf-page .student-card h5 {
+    margin-top: 18px;
+    font-weight: 700;
+    font-size: 1.15rem;
+    color: #1f2937;
+}
+
+.sf-page .student-card p {
+    margin-bottom: 5px;
+    color: #6b7280;
+    font-size: .88rem;
+}
+
+/* Placeholder text stays plain; only the "Student Selected" state becomes a pill */
+
+.sf-page #student-info {
+    margin-top: 12px;
+    font-size: .85rem;
+    color: #6b7280;
+    transition: .25s;
+}
+
+.sf-page #student-info .text-success {
+    display: inline-flex;
+    align-items: center;
+    gap: .4rem;
+    background: linear-gradient(135deg, #ecfdf5, #d1fae5);
+    color: #059669 !important;
+    padding: .4rem .9rem;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: .82rem;
+    animation: sfFadeUp .3s ease both;
+}
+
+/* "Current Points" badge above the hr */
+
+.sf-page .student-card .badge-success {
+    background: linear-gradient(135deg, #ecfdf5, #d1fae5);
+    color: #059669;
+    box-shadow: 0 3px 10px rgba(5, 150, 105, .12);
+}
+
+/* =====================================
+   Fine Summary (used in create_modal.php)
+===================================== */
+
+.sf-page .summary-card {
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #fef5f5, #fef2f2) !important;
+    box-shadow: 0 6px 18px rgba(220, 38, 38, .08);
+    transition: transform .3s, box-shadow .3s;
+    position: relative;
+}
+
+.sf-page .summary-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 26px rgba(220, 38, 38, .14);
+}
+
+.sf-page .summary-card .card-header {
+    background: transparent;
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.sf-page .summary-card .small-box {
+    margin-bottom: 0;
+    border: none;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(31, 41, 55, .06);
+    transition: transform .2s;
+}
+
+.sf-page .summary-card .small-box:hover {
+    transform: translateY(-3px);
+}
+
+.sf-page .summary-card .small-box .inner h3 {
+    font-size: 1.6rem;
+    font-weight: 800;
+    margin-bottom: 0;
+    background: linear-gradient(135deg, #dc2626, #b91c1c);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    transition: transform .2s;
+    animation: sfCountPop .4s cubic-bezier(.22, 1, .36, 1) both;
+}
+
+.sf-page .summary-card .small-box:hover .inner h3 {
+    transform: scale(1.08);
+}
+
+.sf-page .summary-card .small-box .inner p {
+    font-size: .72rem;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+    color: #9ca3af;
+    font-weight: 600;
+    margin-top: 2px;
+    margin-bottom: 0;
+}
+
+@keyframes sfCountPop {
+    from {
+        opacity: 0;
+        transform: scale(.7);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Remaining Balance turns red if it goes negative — requires JS toggle, see note below */
+
+.sf-page #remainingPoints.text-danger {
+    background: linear-gradient(135deg, #dc2626, #7f1d1d) !important;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* =====================================
+   Form
+===================================== */
+
+.sf-page .modal-body label,
+.sf-page .form-group label {
+    font-weight: 600;
+    font-size: 0.875rem;
+    color: #374151;
+}
+
+.sf-page .form-control {
+    border-radius: 8px;
+    border-color: #e5e7eb;
+    transition: border-color .25s, box-shadow .25s, transform .15s;
+}
+
+.sf-page .form-control:focus {
+    border-color: #4f7cff;
+    box-shadow: 0 0 0 4px rgba(79, 124, 255, 0.12);
+    transform: translateY(-1px);
+}
+
+.sf-page textarea.form-control {
+    resize: vertical;
+}
+
+/* =====================================
+   PREMIUM STUDENT FINE MODAL 
+===================================== */
+
+/* 1. Modal Entrance Animation */
+@keyframes sfModalSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.sf-page .modal-dialog {
+    animation: sfModalSlideUp 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.sf-page .modal-content {
+    border: none;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    background: #ffffff;
+}
+
+/* 2. Premium Header (Matches Add Student) */
+.sf-page .modal-header {
+    background: linear-gradient(135deg, #4338ca 0%, #6366f1 50%, #8b5cf6 100%) !important;
+    padding: 2.5rem 2rem !important;
+    position: relative;
+    color: white !important;
+    border: none !important;
+}
+
+.sf-page .modal-header::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background: url('https://www.transparenttextures.com/patterns/cubes.png');
+    opacity: 0.1;
+    pointer-events: none;
+}
+
+.sf-page .modal-title {
+    font-weight: 800 !important;
+    font-size: 1.5rem !important;
+    color: white !important;
+    z-index: 2;
+}
+
+.sf-page .modal-header .close {
+    color: white !important;
+    opacity: 0.8;
+    z-index: 10;
+    outline: none;
+}
+
+/* 3. Floating Student Card (The Overlap Effect) */
+.sf-page .student-card {
+    margin-top: -60px;
+    /* Overlaps the header */
+    z-index: 5;
+    background: #fff;
+    border-radius: 20px;
+    padding: 1.5rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border: 1px solid #eef2ff;
+    position: relative;
+}
+
+.sf-page .preview-photo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #fff;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    margin-bottom: 1rem;
+}
+
+/* 4. Premium Inputs */
+.sf-page .form-floating-custom {
+    position: relative;
+    margin-bottom: 1.2rem;
+}
+
+.sf-page .premium-input {
+    background: #f8fafc !important;
+    border: 2px solid #e2e8f0 !important;
+    border-radius: 12px !important;
+    padding: 12px 16px 12px 45px !important;
+    height: auto !important;
+    font-weight: 500;
+    transition: all 0.3s ease !important;
+}
+
+.sf-page .premium-input:focus {
+    background: #fff !important;
+    border-color: #6366f1 !important;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1) !important;
+}
+
+.sf-page .input-icon {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #94a3b8;
+    z-index: 10;
+}
+
+.sf-page .premium-input:focus+.input-icon {
+    color: #6366f1;
+}
+
+/* 5. Summary Card (Penalty Preview) */
+.sf-page .summary-card {
+    background: #fdf2f2 !important;
+    border-radius: 15px !important;
+    border: 1px dashed #f87171 !important;
+    padding: 1rem;
+}
+
+.sf-page .summary-value {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #dc2626;
+}
+
+/* 6. Footer Button */
+.sf-page .btn-premium-save {
+    background: linear-gradient(135deg, #4338ca 0%, #6366f1 100%);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 30px;
+    font-weight: 700;
+    box-shadow: 0 4px 15px rgba(67, 56, 202, 0.4);
+}

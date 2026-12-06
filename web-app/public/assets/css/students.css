@@ -1,0 +1,983 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+.st-page {
+    font-family: 'Inter', sans-serif;
+}
+
+/* =====================================
+   Page & Cards
+===================================== */
+
+.st-page .card {
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(31, 41, 55, .06);
+    transition: box-shadow .3s;
+    overflow: hidden;
+}
+
+.st-page .card:hover {
+    box-shadow: 0 10px 28px rgba(31, 41, 55, .1);
+}
+
+.st-page .card-header {
+    background: #fff;
+    border-bottom: 1px solid #f1f3f9;
+    padding: 1rem 1.4rem;
+}
+
+.st-page .card-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #1f2937;
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
+
+.st-page .card-title i {
+    color: #4f7cff;
+    font-size: 0.95rem;
+}
+
+.st-page .card-footer {
+    background: #fafbfe;
+    border-top: 1px solid #f1f3f9;
+}
+
+.st-page label {
+    font-weight: 600;
+    font-size: 0.875rem;
+    color: #374151;
+}
+
+.st-page .form-control {
+    border-color: #e5e7eb;
+    border-radius: 8px;
+    transition: .2s;
+}
+
+.st-page .form-control:focus {
+    border-color: #4f7cff;
+    box-shadow: 0 0 0 4px rgba(79, 124, 255, 0.12);
+}
+
+.st-page .form-text {
+    font-size: 0.8rem;
+    color: #9ca3af;
+}
+
+/* =====================================
+   Buttons
+===================================== */
+
+.st-page .btn {
+    border-radius: 9px;
+    font-weight: 600;
+    transition: .25s cubic-bezier(.22, 1, .36, 1);
+}
+
+.st-page .btn-primary {
+    background: linear-gradient(135deg, #4f7cff, #3b5bfd);
+    border-color: transparent;
+    box-shadow: 0 4px 12px rgba(59, 91, 253, .28);
+}
+
+.st-page .btn-primary:hover {
+    background: linear-gradient(135deg, #4f7cff, #3b5bfd);
+    border-color: transparent;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(59, 91, 253, .35);
+    opacity: 1;
+}
+
+.st-page .btn-outline-secondary {
+    border-color: #d1d5db;
+    color: #6b7280;
+}
+
+.st-page .btn-outline-secondary:hover {
+    background: linear-gradient(135deg, #4f7cff, #3b5bfd);
+    border-color: transparent;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(59, 91, 253, .3);
+}
+
+.st-page .btn-outline-danger:hover {
+    background: linear-gradient(135deg, #f87171, #dc2626);
+    border-color: transparent;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(220, 38, 38, .3);
+}
+
+.st-page .btn-outline-success:hover {
+    background: linear-gradient(135deg, #34d399, #059669);
+    border-color: transparent;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(5, 150, 105, .3);
+}
+
+.st-page .btn-sm {
+    margin-right: 2px;
+}
+
+/* =====================================
+   Card Header Layout
+===================================== */
+
+.st-page .st-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.st-page .st-card-header-actions {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+}
+
+/* =====================================
+   Photos
+===================================== */
+
+.st-page .st-photo-thumb {
+    width: 44px;
+    height: 44px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    box-shadow: 0 2px 8px rgba(31, 41, 55, .15);
+    transition: .25s;
+}
+
+.st-page .st-photo-thumb:hover {
+    transform: scale(1.12);
+}
+
+.st-page .st-photo-lg {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #fff;
+    box-shadow: 0 8px 24px rgba(31, 41, 55, .18);
+}
+
+/* =====================================
+   Statistics
+===================================== */
+
+.st-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    background: #fff;
+    border: none;
+    border-radius: 14px;
+    padding: 1.2rem 1.3rem;
+    height: 100%;
+    box-shadow: 0 6px 18px rgba(31, 41, 55, .06);
+    transition: .3s cubic-bezier(.22, 1, .36, 1);
+}
+
+.st-stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgba(31, 41, 55, .12);
+}
+
+.st-stat-icon {
+    flex-shrink: 0;
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.05rem;
+    box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .02);
+}
+
+.st-stat-icon.primary {
+    background: linear-gradient(135deg, #eef2ff, #e0e7ff);
+    color: #4338ca;
+}
+
+.st-stat-icon.success {
+    background: linear-gradient(135deg, #ecfdf5, #d1fae5);
+    color: #059669;
+}
+
+.st-stat-icon.danger {
+    background: linear-gradient(135deg, #fef2f2, #fee2e2);
+    color: #dc2626;
+}
+
+.st-stat-icon.info {
+    background: linear-gradient(135deg, #eff6ff, #dbeafe);
+    color: #2563eb;
+}
+
+.st-stat-value {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #111827;
+    line-height: 1.2;
+}
+
+.st-stat-label {
+    font-size: 0.8rem;
+    color: #6b7280;
+    font-weight: 500;
+}
+
+/* =====================================
+   Table
+===================================== */
+
+.st-page .table td,
+.st-page .table th {
+    vertical-align: middle;
+}
+
+.st-page .table thead th {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #6b7280;
+    font-weight: 700;
+    border-top: none;
+    border-bottom: 2px solid #f1f3f9;
+    background: #fafbfe;
+    padding: 14px 12px;
+}
+
+.st-page .table td {
+    font-size: 0.9rem;
+    color: #1f2937;
+    border-color: #f1f3f9;
+    padding: 13px 12px;
+}
+
+.st-page .table-hover tbody tr {
+    transition: background-color .2s;
+}
+
+.st-page .table-hover tbody tr:hover {
+    background: #f5f7ff;
+}
+
+/* Read-only info table on the View page */
+.st-page .st-info-table th {
+    background: #fafbfe;
+    color: #6b7280;
+    font-weight: 600;
+    font-size: 0.85rem;
+    border-color: #f1f3f9;
+}
+
+.st-page .st-info-table td {
+    font-size: 0.9rem;
+    color: #1f2937;
+    border-color: #f1f3f9;
+}
+
+/* =====================================
+   Search
+===================================== */
+
+.st-page .st-search {
+    max-width: 450px;
+}
+
+.st-page .st-search .form-control {
+    border-radius: 8px 0 0 8px;
+    border-color: #e5e7eb;
+}
+
+.st-page .st-search .input-group-text {
+    background: #fafbfe;
+    border-color: #e5e7eb;
+    color: #9ca3af;
+    border-radius: 0 8px 8px 0;
+}
+
+/* =====================================
+   Badges
+===================================== */
+
+.st-page .badge {
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.4rem 0.75rem;
+    border-radius: 20px;
+    letter-spacing: .2px;
+}
+
+.st-page .badge-pill-neutral {
+    background: #f3f4f6;
+    color: #374151;
+}
+
+.st-page .badge-pill-success {
+    background: linear-gradient(135deg, #ecfdf5, #d1fae5);
+    color: #059669;
+}
+
+.st-page .badge-pill-danger {
+    background: linear-gradient(135deg, #fef2f2, #fee2e2);
+    color: #dc2626;
+}
+
+.st-page .badge-pill-warning {
+    background: linear-gradient(135deg, #fffbeb, #fef3c7);
+    color: #b45309;
+}
+
+/* =====================================
+   Student Profile Page
+===================================== */
+
+.st-page .st-points-highlight {
+    background: linear-gradient(135deg, #f5f7ff, #eef2ff);
+    border: 1px solid #e0e7ff;
+    border-radius: 14px;
+    padding: 1.1rem;
+    transition: .3s;
+}
+
+.st-page .st-points-highlight:hover {
+    box-shadow: 0 10px 24px rgba(79, 124, 255, .15);
+    transform: translateY(-3px);
+}
+
+.st-page .st-points-value {
+    font-size: 1.75rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #4f7cff, #3b5bfd);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    line-height: 1.2;
+}
+
+.st-page .st-points-label {
+    font-size: 0.8rem;
+    color: #6b7280;
+    font-weight: 500;
+}
+
+.st-page .font-weight-600 {
+    font-weight: 600;
+}
+
+.st-page .st-tabs {
+    border-bottom: 1px solid #f1f3f9;
+    padding: 0 1.25rem;
+}
+
+.st-page .st-tabs .nav-link {
+    border: none;
+    color: #6b7280;
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 0.9rem 0.25rem;
+    margin-right: 1.5rem;
+    border-bottom: 2px solid transparent;
+    transition: .2s;
+}
+
+.st-page .st-tabs .nav-link:hover {
+    color: #4f7cff;
+}
+
+.st-page .st-tabs .nav-link.active {
+    color: #3b5bfd;
+    border-bottom: 2px solid #3b5bfd;
+    background: transparent;
+}
+
+/* =====================================
+   Quick View Modal
+===================================== */
+
+.st-quickview .st-photo-lg {
+    width: 180px !important;
+    /* Increased size */
+    height: 180px !important;
+    /* Increased size */
+    margin-bottom: 15px;
+    /* Added a little gap below the big photo */
+}
+
+.st-quickview-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.65rem;
+}
+
+.st-quickview-icon {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #eff6ff, #dbeafe);
+    color: #2563eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+}
+
+.st-quickview-label {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: #9ca3af;
+    font-weight: 700;
+    margin-bottom: 0.15rem;
+}
+
+.st-quickview-value {
+    font-size: 0.9rem;
+    color: #1f2937;
+    font-weight: 500;
+    word-break: break-word;
+}
+
+.st-page .st-modal-footer {
+    border-top: 1px solid #f1f3f9;
+    padding-top: 1rem;
+    margin-top: 0.5rem;
+}
+
+/* =====================================
+   Edit Student Form — Enhanced
+===================================== */
+
+.st-quickview form,
+form.st-quickview {
+    animation: stFormFadeIn .4s ease both;
+}
+
+@keyframes stFormFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Photo preview */
+
+.st-quickview .previewImage.st-photo-lg {
+    transition: transform .35s cubic-bezier(.22, 1, .36, 1), box-shadow .35s;
+    cursor: pointer;
+}
+
+.st-quickview .previewImage.st-photo-lg:hover {
+    transform: scale(1.06) rotate(1deg);
+    box-shadow: 0 12px 30px rgba(79, 124, 255, .25);
+}
+
+.st-quickview .form-group.text-left {
+    animation: stFormFadeIn .45s ease both;
+    animation-delay: .05s;
+}
+
+.st-quickview .form-control-file {
+    border: 1px dashed #d1d5db;
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-size: .85rem;
+    background: #fafbfe;
+    transition: .25s;
+}
+
+.st-quickview .form-control-file:hover {
+    border-color: #4f7cff;
+    background: #f5f7ff;
+}
+
+/* Staggered field entrance */
+
+.st-quickview .row>[class^="col-"] {
+    animation: stFormFadeIn .45s cubic-bezier(.22, 1, .36, 1) both;
+}
+
+.st-quickview .row>[class^="col-"]:nth-child(1) {
+    animation-delay: .06s;
+}
+
+.st-quickview .row>[class^="col-"]:nth-child(2) {
+    animation-delay: .10s;
+}
+
+.st-quickview .row>[class^="col-"]:nth-child(3) {
+    animation-delay: .14s;
+}
+
+.st-quickview .row>[class^="col-"]:nth-child(4) {
+    animation-delay: .18s;
+}
+
+.st-quickview .row>[class^="col-"]:nth-child(5) {
+    animation-delay: .22s;
+}
+
+.st-quickview .row>[class^="col-"]:nth-child(6) {
+    animation-delay: .26s;
+}
+
+.st-quickview .row>[class^="col-"]:nth-child(7) {
+    animation-delay: .30s;
+}
+
+.st-quickview .row>[class^="col-"]:nth-child(8) {
+    animation-delay: .34s;
+}
+
+/* Input focus polish */
+
+.st-quickview .form-group {
+    position: relative;
+    margin-bottom: 1.15rem;
+}
+
+.st-quickview label {
+    transition: color .2s;
+}
+
+.st-quickview .form-control {
+    border-radius: 9px;
+    border: 1.5px solid #e5e7eb;
+    padding: 10px 14px;
+    font-size: .9rem;
+    transition: border-color .25s, box-shadow .25s, transform .15s;
+}
+
+.st-quickview .form-control:focus {
+    border-color: #4f7cff;
+    box-shadow: 0 0 0 4px rgba(79, 124, 255, .12);
+    transform: translateY(-1px);
+}
+
+.st-quickview .form-control:focus+label,
+.st-quickview .form-group:focus-within label {
+    color: #3b5bfd;
+}
+
+/* Readonly field (Student ID) — visually distinct */
+
+.st-quickview .form-control[readonly] {
+    background: #f9fafb;
+    color: #6b7280;
+    border-style: dashed;
+    cursor: not-allowed;
+}
+
+/* Required asterisk */
+
+.st-quickview .text-danger {
+    transition: transform .2s;
+    display: inline-block;
+}
+
+.st-quickview .form-group:focus-within .text-danger {
+    transform: scale(1.3);
+}
+
+/* Footer buttons */
+
+.st-quickview .st-modal-footer,
+form.st-quickview>div:last-child {
+    animation: stFormFadeIn .5s ease both;
+    animation-delay: .4s;
+}
+
+.st-quickview .btn {
+    transition: transform .2s cubic-bezier(.22, 1, .36, 1), box-shadow .25s, background .25s;
+}
+
+.st-quickview .btn:active {
+    transform: scale(.96);
+}
+
+.st-quickview .btn-primary i {
+    transition: transform .3s;
+}
+
+.st-quickview .btn-primary:hover i {
+    transform: rotate(-8deg) scale(1.1);
+}
+
+/* Small helper text fade */
+
+.st-quickview .form-text {
+    transition: opacity .2s;
+}
+
+/* =====================================
+   Modal Shell — Stunning Upgrade
+===================================== */
+
+/* Frosted, dimmed backdrop instead of flat black */
+
+.modal-backdrop.show {
+    opacity: .55;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+/* Modal container */
+
+.modal-content:has(.st-quickview) {
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 30px 70px rgba(15, 23, 42, .35);
+    animation: stModalPop .35s cubic-bezier(.22, 1, .36, 1) both;
+}
+
+@keyframes stModalPop {
+    from {
+        opacity: 0;
+        transform: scale(.94) translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+/* Header band — gradient instead of plain white */
+
+.modal-content:has(.st-quickview) .modal-header {
+    background: linear-gradient(135deg, #4f7cff 0%, #3b5bfd 55%, #6366f1 100%);
+    border-bottom: none;
+    padding: 1.25rem 1.5rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.modal-content:has(.st-quickview) .modal-header::before {
+    content: '';
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    background: rgba(255, 255, 255, .1);
+    border-radius: 50%;
+    top: -70px;
+    right: -40px;
+}
+
+.modal-content:has(.st-quickview) .modal-header::after {
+    content: '';
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background: rgba(255, 255, 255, .08);
+    border-radius: 50%;
+    bottom: -50px;
+    left: 30%;
+}
+
+.modal-content:has(.st-quickview) .modal-title {
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.15rem;
+    position: relative;
+    z-index: 2;
+}
+
+.modal-content:has(.st-quickview) .modal-header .close {
+    color: #fff;
+    opacity: .85;
+    text-shadow: none;
+    position: relative;
+    z-index: 2;
+    transition: .2s;
+}
+
+.modal-content:has(.st-quickview) .modal-header .close:hover {
+    opacity: 1;
+    transform: rotate(90deg);
+}
+
+/* Body — soft tinted background instead of plain white */
+
+.modal-content:has(.st-quickview) .modal-body {
+    background: linear-gradient(180deg, #f7f9ff 0%, #ffffff 100%);
+    padding: 2rem 1.75rem;
+}
+
+/* Photo area gets a glowing ring against the tinted background */
+
+.st-quickview .previewImage.st-photo-lg {
+    box-shadow: 0 0 0 6px #fff, 0 10px 28px rgba(79, 124, 255, .25);
+}
+
+.st-quickview .previewImage.st-photo-lg:hover {
+    box-shadow: 0 0 0 6px #fff, 0 16px 36px rgba(79, 124, 255, .35);
+}
+
+/* Footer — lift it off the body visually */
+
+.modal-content:has(.st-quickview) .modal-footer,
+.st-quickview .st-modal-footer {
+    background: #fafbfe;
+    border-top: 1px solid #eef1f8;
+}
+
+/* =====================================
+   COMPACT PREMIUM MODAL (FIXED SIZE)
+===================================== */
+
+/* 1. Modal Entrance Animation */
+@keyframes modalSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.premium-modal .modal-dialog {
+    max-width: 620px;
+    /* Compact width */
+    margin: 1.75rem auto;
+    animation: modalSlideUp 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.premium-modal .modal-content {
+    border: none;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+    background: #ffffff;
+}
+
+/* 2. Compact Header */
+.premium-header {
+    background: linear-gradient(135deg, #4338ca 0%, #6366f1 100%);
+    padding: 1.25rem 1.5rem;
+    position: relative;
+    color: white;
+}
+
+.premium-title {
+    font-weight: 800;
+    font-size: 1.2rem;
+    margin-bottom: 2px;
+    letter-spacing: -0.3px;
+}
+
+.premium-subtitle {
+    font-size: 0.85rem;
+    opacity: 0.85;
+    margin-bottom: 0;
+}
+
+.premium-header .close {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    color: white;
+    opacity: 0.7;
+    z-index: 10;
+}
+
+/* 3. Compact Photo (Side-by-Side) */
+.profile-upload-wrapper {
+    position: relative;
+    width: 100px;
+    height: 100px;
+    flex-shrink: 0;
+}
+
+.premium-preview {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    background: #f1f5f9;
+    border: 4px solid #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    display: block;
+}
+
+.premium-upload-btn {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background: #4f46e5;
+    color: white;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border: 2px solid #fff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    transition: all 0.2s;
+}
+
+.premium-upload-btn:hover {
+    transform: scale(1.1);
+}
+
+/* 4. Tightened Form Elements */
+.compact-body {
+    padding: 1.5rem !important;
+}
+
+.form-floating-custom {
+    position: relative;
+    margin-bottom: 0.85rem;
+    /* Reduced margin */
+}
+
+.premium-input {
+    background: #f8fafc !important;
+    border: 1.5px solid #e2e8f0 !important;
+    border-radius: 10px !important;
+    padding: 10px 12px 10px 42px !important;
+    height: auto !important;
+    font-size: 0.875rem !important;
+    font-weight: 500;
+    transition: all 0.25s ease !important;
+}
+
+.premium-input:focus {
+    background: #fff !important;
+    border-color: #6366f1 !important;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1) !important;
+}
+
+.input-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #94a3b8;
+    font-size: 0.85rem;
+    z-index: 5;
+}
+
+.section-divider {
+    font-size: 0.7rem;
+    font-weight: 800;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 1.2rem 0 0.8rem;
+    display: flex;
+    align-items: center;
+}
+
+.section-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #f1f5f9;
+    margin-left: 10px;
+}
+
+/* 5. Footer Buttons */
+.btn-premium-save {
+    background: linear-gradient(135deg, #4338ca 0%, #6366f1 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 22px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    box-shadow: 0 4px 12px rgba(67, 56, 202, 0.3);
+}
+
+.btn-premium-save:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 15px rgba(67, 56, 202, 0.4);
+    color: white;
+}
+
+/* --- Photo Zoom (Lightbox) Styles --- */
+.st-lightbox {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    /* Higher than any modal */
+    padding-top: 50px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(15, 23, 42, 0.9);
+    /* Dark semi-transparent */
+    backdrop-filter: blur(8px);
+    /* Modern blur effect */
+}
+
+.lightbox-content {
+    margin: auto;
+    display: block;
+    width: 80%;
+    max-width: 600px;
+    /* Adjust based on how big you want it */
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+    animation: zoomAnimation 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+@keyframes zoomAnimation {
+    from {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.close-lightbox {
+    position: absolute;
+    top: 30px;
+    right: 40px;
+    color: #f1f1f1;
+    font-size: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.close-lightbox:hover {
+    color: #bbb;
+}
+
+/* Pointer cursor for the photo in the modal to indicate it's clickable */
+.st-quickview .st-photo-lg {
+    cursor: zoom-in;
+    transition: 0.3s;
+}
+
+.st-quickview .st-photo-lg:hover {
+    filter: brightness(0.9);
+}

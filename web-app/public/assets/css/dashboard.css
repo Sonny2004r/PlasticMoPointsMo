@@ -1,0 +1,360 @@
+/* ============================================
+   DASHBOARD — ENHANCED
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+.content-wrapper {
+    background: linear-gradient(180deg, #f4f7fe 0%, #eef2fb 100%);
+    font-family: 'Inter', sans-serif;
+}
+
+/* Dashboard Header */
+
+.content-header h1 {
+    font-weight: 800;
+    font-size: 2rem;
+    background: linear-gradient(135deg, #1f2937 0%, #4338ca 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    letter-spacing: -.5px;
+}
+
+.content-header p {
+    margin-top: 5px;
+    color: #6b7280;
+    font-size: .95rem;
+}
+
+/* ============================================
+   SMALL BOXES (Stat Cards)
+   ============================================ */
+
+.small-box {
+    position: relative;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(31, 41, 55, .12);
+    transition: .35s cubic-bezier(.22, 1, .36, 1);
+    border: none;
+}
+
+.small-box::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(255, 255, 255, .25), rgba(255, 255, 255, 0));
+    pointer-events: none;
+}
+
+.small-box::after {
+    content: '';
+    position: absolute;
+    width: 140px;
+    height: 140px;
+    background: rgba(255, 255, 255, .12);
+    border-radius: 50%;
+    top: -50px;
+    right: -30px;
+}
+
+.small-box:hover {
+    transform: translateY(-8px) scale(1.015);
+    box-shadow: 0 20px 40px rgba(31, 41, 55, .22);
+}
+
+.small-box .inner {
+    position: relative;
+    z-index: 2;
+    padding: 22px 20px;
+}
+
+.small-box h3 {
+    font-weight: 800;
+    font-size: 2.4rem;
+    margin-bottom: 2px;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, .08);
+}
+
+.small-box p {
+    font-weight: 500;
+    opacity: .95;
+    font-size: .95rem;
+}
+
+.small-box .icon {
+    position: absolute;
+    top: 14px;
+    right: 18px;
+    z-index: 2;
+    opacity: .35;
+    font-size: 2.6rem;
+    transition: .35s;
+}
+
+.small-box:hover .icon {
+    opacity: .55;
+    transform: scale(1.1) rotate(8deg);
+}
+
+.small-box.bg-primary {
+    background: linear-gradient(135deg, #4f7cff 0%, #3b5bfd 100%);
+}
+
+.small-box.bg-success {
+    background: linear-gradient(135deg, #34d399 0%, #16a34a 100%);
+}
+
+.small-box.bg-info {
+    background: linear-gradient(135deg, #22d3ee 0%, #0891b2 100%);
+}
+
+.small-box.bg-warning {
+    background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+}
+
+/* ============================================
+   CARDS
+   ============================================ */
+
+.card {
+    border: none;
+    border-radius: 18px;
+    box-shadow: 0 6px 20px rgba(31, 41, 55, .06);
+    transition: box-shadow .3s;
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+}
+
+.card:hover {
+    box-shadow: 0 10px 30px rgba(31, 41, 55, .1);
+}
+
+.card-header {
+    background: #fff;
+    border-bottom: 1px solid #f1f3f9;
+    font-weight: 700;
+    padding: 18px 22px;
+}
+
+.card-title {
+    display: flex;
+    align-items: center;
+    color: #1f2937;
+    font-size: 1.05rem;
+}
+
+.card-title i {
+    color: #4f7cff;
+}
+
+.card-body {
+    padding: 22px;
+}
+
+/* ============================================
+   STATUS CARDS
+   ============================================ */
+
+.status-card {
+    background: #f8fafc;
+    border-radius: 14px;
+    padding: 20px;
+    text-align: center;
+    border-left: 5px solid #4f7cff;
+    transition: .3s cubic-bezier(.22, 1, .36, 1);
+    position: relative;
+}
+
+.status-card:hover {
+    transform: translateY(-4px);
+    background: #fff;
+    box-shadow: 0 12px 25px rgba(79, 124, 255, .15);
+    border-left-color: #3b5bfd;
+}
+
+.status-card h5 {
+    margin-bottom: 12px;
+    font-weight: 700;
+    color: #374151;
+    font-size: .9rem;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+}
+
+.status-card strong {
+    font-size: 1.05rem;
+    color: #1f2937;
+}
+
+/* Badges inside status cards */
+
+.status-card .badge {
+    font-size: .85rem;
+    font-weight: 600;
+    padding: 7px 16px;
+    border-radius: 20px;
+    letter-spacing: .3px;
+}
+
+.badge-success {
+    background: linear-gradient(135deg, #34d399, #16a34a) !important;
+    box-shadow: 0 4px 10px rgba(22, 163, 74, .3);
+}
+
+.badge-primary {
+    background: linear-gradient(135deg, #4f7cff, #3b5bfd) !important;
+    box-shadow: 0 4px 10px rgba(59, 91, 253, .3);
+}
+
+/* ============================================
+   QUICK ACTION BUTTONS
+   ============================================ */
+
+.btn {
+    border-radius: 10px;
+    font-weight: 600;
+    padding: 10px 18px;
+    border: none;
+    transition: .25s cubic-bezier(.22, 1, .36, 1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .08);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, .15);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #4f7cff, #3b5bfd);
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #34d399, #16a34a);
+}
+
+.btn-warning {
+    background: linear-gradient(135deg, #fbbf24, #f59e0b);
+    color: #fff;
+}
+
+.btn-info {
+    background: linear-gradient(135deg, #22d3ee, #0891b2);
+    color: #fff;
+}
+
+/* ============================================
+   CHART
+   ============================================ */
+
+#monthlyChart {
+    min-height: 350px;
+}
+
+/* ============================================
+   TABLES
+   ============================================ */
+
+.table {
+    margin-bottom: 0;
+}
+
+.table td,
+.table th {
+    vertical-align: middle;
+    padding: 14px 12px;
+    border-color: #f1f3f9;
+}
+
+.table thead th {
+    font-weight: 700;
+    color: #6b7280;
+    font-size: .78rem;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+    border-bottom: 2px solid #f1f3f9;
+    background: #fafbfe;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: #fafbff;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #f0f4ff;
+}
+
+.table tbody tr {
+    transition: background-color .2s;
+}
+
+/* ============================================
+   SIDEBAR NAV LINKS (subtle polish)
+   ============================================ */
+
+.nav-sidebar .nav-link {
+    border-radius: 10px;
+    margin: 2px 8px;
+    transition: .2s;
+}
+
+.nav-sidebar .nav-link.active {
+    background: linear-gradient(135deg, #4f7cff, #3b5bfd) !important;
+    box-shadow: 0 4px 12px rgba(59, 91, 253, .35);
+}
+
+/* ============================================
+   ENTRANCE ANIMATION
+   ============================================ */
+
+.small-box,
+.card {
+    animation: fadeSlideUp .5s ease both;
+}
+
+.row .col-lg-3:nth-child(1) .small-box {
+    animation-delay: .05s;
+}
+
+.row .col-lg-3:nth-child(2) .small-box {
+    animation-delay: .1s;
+}
+
+.row .col-lg-3:nth-child(3) .small-box {
+    animation-delay: .15s;
+}
+
+.row .col-lg-3:nth-child(4) .small-box {
+    animation-delay: .2s;
+}
+
+@keyframes fadeSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(16px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+@media (max-width:768px) {
+    .small-box h3 {
+        font-size: 1.9rem;
+    }
+
+    .card-body {
+        padding: 16px;
+    }
+}

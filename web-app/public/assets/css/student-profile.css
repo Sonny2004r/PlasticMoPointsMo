@@ -1,0 +1,110 @@
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f4f6f9;
+}
+
+header{
+    background:#0D47A1;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:12px 30px;
+}
+
+.logo-area{
+    display:flex;
+    align-items:center;
+}
+
+.logo-area img{
+    width:42px;
+    margin-right:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:18px;
+    font-weight:bold;
+}
+
+.container{
+    width:90%;
+    margin:30px auto;
+}
+
+.profile-card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    display:flex;
+    gap:30px;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+    margin-bottom:30px;
+}
+
+.photo img{
+    width:180px;
+    border-radius:8px;
+}
+
+.info{
+    flex:1;
+}
+
+.info p{
+    margin:10px 0;
+    font-size:16px;
+}
+
+.points{
+    color:#0D47A1;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.status{
+    color:green;
+    font-weight:bold;
+}
+
+.table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    margin-bottom:30px;
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+
+.table th{
+    background:#0D47A1;
+    color:white;
+    padding:12px;
+}
+
+.table td{
+    padding:12px;
+    border-bottom:1px solid #ddd;
+}
+
+.table tr:hover{
+    background:#f7f9fc;
+}
+
+.back-btn{
+    margin-top:20px;
+}
+
+.back-btn a{
+    background:#0D47A1;
+    color:white;
+    padding:12px 18px;
+    text-decoration:none;
+    border-radius:6px;
+}
+
+.back-btn a:hover{
+    background:#1565C0;
+}

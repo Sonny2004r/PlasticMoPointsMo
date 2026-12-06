@@ -1,0 +1,21 @@
+/* Fade effect */
+
+body {
+    opacity: 1;
+    transition: opacity .25s ease;
+}
+
+body.fade-out {
+    opacity: 0;
+}
+
+body.fade-in {
+    opacity: 0;
+    animation: fadeIn .25s forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}

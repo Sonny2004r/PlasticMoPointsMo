@@ -1,0 +1,46 @@
+
+# Python environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# IDE settings
+.vscode/
+.idea/
+
+# Local environment and secrets
+.env
+**/.env
+
+# CodeIgniter dependencies and generated files
+web-app/vendor/
+web-app/writable/cache/*
+web-app/writable/debugbar/*
+web-app/writable/logs/*
+web-app/writable/session/*
+web-app/writable/uploads/*
+
+# Keep placeholder files
+!web-app/writable/cache/index.html
+!web-app/writable/debugbar/index.html
+!web-app/writable/logs/index.html
+!web-app/writable/session/index.html
+!web-app/writable/uploads/index.html
+
+# Temporary files
+*.log
+*.tmp
+
+# Windows and macOS
+Thumbs.db
+.DS_Store
+
+
+# Original database dump containing real records
+plastic_mo_points_mo.sql
+
+# Uploaded administrator and student photos
+web-app/public/uploads/*
+!web-app/public/uploads/index.html
+
+/.vscode
